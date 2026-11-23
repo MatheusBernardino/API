@@ -5,3 +5,4 @@ data,tipo,indicador,canal,quem_de_fora,valor,descricao,arquivo
 2026-10-30,contagem,total de visitantes unicos no repositorio,github,,1,Visitantes unicos dos ultimos 14 dias ate a data do print (GitHub Insights Traffic),evidencias/2026-10-30-visitantes_github.png
 2026-11-13,contagem,total de visitantes unicos no repositorio,github,,2,Visitantes unicos dos ultimos 14 dias ate a data do print (GitHub Insights Traffic),evidencias/2026-11-13-visitantes_github.png
 2026-11-19,qualitativa,abordagem ao publico externo,dm_e_whatsapp,"@seeanimais, @estranhascuriosidade, grupo Alunos IUV0005 2026.2",3,Nova rodada de abordagem enviando link direto do Google Colab (com modo demonstracao) e formulario de feedback,evidencias/2026-11-19-rodada_abordagem_colab.pdf
+2026-11-22,contagem,total de respostas no formulario do google,google_forms,,0,Quantidade de respostas no forms até o dia 22/11/2026,evidencias/2026-11-22-forms_respostas.png
