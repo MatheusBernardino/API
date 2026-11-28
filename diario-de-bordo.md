@@ -132,4 +132,19 @@
 - **Obstáculo:** O canal `@oLoboShortsBR`, que também deveria ser reabordado nesta rodada, não disponibiliza canal de contato direto (como e-mail ou perfil no Instagram), restando apenas a seção pública de comentários dos vídeos no YouTube; por ser um meio de baixa visibilidade para mensagens com múltiplos links, optou-se por não contatá-lo novamente por essa via e expandir a divulgação para o grupo `Alunos IUV0005 2026.2`.
 - **Contato com o público:** Reabordagem via DM no Instagram/TikTok aos canais `@seeanimais` e `@estranhascuriosidade` e divulgação no grupo de WhatsApp `Alunos IUV0005 2026.2`, com link direto para teste no Google Colab e formulário de avaliação.
 - **Evidência coletada:** Capturas das novas abordagens consolidadas em `evidencias/2026-11-19-rodada_abordagem_colab.pdf` e registradas no `evidencias.csv`.
-- **Próxima semana:** Coletar as respostas recebidas no formulário de feedback(dia 22/11 e nas semanas seguintes) e o 4º print quinzenal de visitantes únicos (27/11) para consolidar a entrega do Marco 3.
+- **Próxima semana:** Coletar as respostas recebidas no formulário de feedback (dia 22/11 e nas semanas seguintes) e o 4º print quinzenal de visitantes únicos (27/11) para consolidar a entrega do Marco 3.
+
+---
+
+#### Semana de 27/11
+
+- **Quem trabalhou e quanto:** Matheus — 2h; Joab — 1h
+- **O que foi feito:**
+  - Verificação e acompanhamento contínuo do painel do Google Forms e dos canais de mensagem direta, constatando a permanência de zero respostas do público externo abordado (Matheus).
+  - Coleta da 4ª captura de tela quinzenal de tráfego de visitantes únicos no GitHub Insights (`evidencias/2026-11-27-visitantes_github.png`) na data estipulada no plano de ação para fechamento do ciclo (Matheus).
+  - Redação e fechamento da ficha de entrega do Marco 3 (`marco-3.md`), documentando os resultados obtidos, cortes realizados e a fundamentação da autopontuação da equipe (Matheus e Joab).
+  - Alinhamento da dupla sobre a preparação para a Socialização (04/12), prevendo a apresentação da demonstração ao vivo do produto e o registro das impressões do público presente na folha do evento (Matheus e Joab).
+- **Obstáculo:** Manutenção do engajamento nulo do público externo nas abordagens assíncronas (nenhuma resposta no formulário nem retorno nas DMs enviadas em 19/11), mantendo o alcance como o principal gargalo do projeto.
+- **Contato com o público:** Nenhum novo contato realizado nesta semana além do monitoramento dos canais já abordados em 19/11 e acompanhamento do formulário de avaliação.
+- **Evidência coletada:** Registro do painel com zero respostas em `evidencias/2026-11-27-forms_respostas.png` (dando sequência ao registro de `22/11`) e print quinzenal de tráfego de visitantes únicos em `evidencias/2026-11-27-visitantes_github.png`, ambos catalogados no `evidencias.csv`.
+- **Próxima semana:** Preparar o roteiro de apresentação e ensaio da demonstração ao vivo para a Socialização (04/12), imprimir as folhas de registro de presença do público externo e concluir as autoavaliações individuais (`autoavaliacao-matheus.md` e `autoavaliacao-joab.md`).
